@@ -1,6 +1,6 @@
 
 Triệu chứng bệnh trĩ ở con gái
-Bệnh lòi dom có thể diễn ra ở mọi đối tượng lứa tuổi. Đặc biệt, bệnh lòi dom ở nữ nếu như không được phát hiện và chữa kịp thời, vi rút có thể lây truyền dẫn đến viêm nhiễm phụ khoa. Bài viết dưới đây sẽ tổng hợp [url=http://cachchuabenhtri.net.vn/nhung-dau-hieu-benh-tri-va-cach-nhan-biet-nhu-the-nao-10245.html]cac dau hieu cua benh tri[/url] ở nữ giới nhằm bạn có thể phòng chống và điều trị bệnh lòi dom tận gốc ngay từ thời kì đầu.
+Bệnh lòi dom có thể diễn ra ở mọi đối tượng lứa tuổi. Đặc biệt, bệnh lòi dom ở nữ nếu như không được phát hiện và chữa kịp thời, vi rút có thể lây truyền dẫn đến viêm nhiễm phụ khoa. Bài viết dưới đây sẽ tổng hợp ở nữ giới nhằm bạn có thể phòng chống và điều trị bệnh lòi dom tận gốc ngay từ thời kì đầu.
 [b]Triệu chứng của trĩ ở đàn bà giới[/b]
 Bệnh trĩ bao gồm 3 loại: trĩ nội, bệnh lòi dom ngoại, bệnh lòi dom tổng hợp. Mỗi một loại bệnh sẽ có Các dấu hiệu tìm ra riêng. nữ giới mắc bệnh trĩ sẽ xuất hiện những biểu hiện cơ bản như sau:
 [b]Chảy máu[/b]
